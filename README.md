@@ -62,5 +62,6 @@ Angesprochen bin ich ab Entgeltgruppe 13 (mindestens E 11) bzw. einer tariflich 
 ![Biodiversitätsdaten](https://img.shields.io/badge/-Biodiversit%C3%A4tsdaten-8B5CF6?style=flat-square&logo=gbif&logoColor=white)
 ![Ontologien](https://img.shields.io/badge/-Ontologien-CC2B5E?style=flat-square&logo=wikidata&logoColor=white)
 
-**Kontakt**
+## Kontakt
+
 [![E-Mail](https://img.shields.io/badge/alvaro@berlin.de-005FAD?style=flat-square&logo=protonmail&logoColor=white)](mailto:alvaro@berlin.de)
