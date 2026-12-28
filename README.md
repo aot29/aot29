@@ -1,4 +1,4 @@
-# Hej, ich bin Álvaro Ortiz Troncoso 👋
+# Hej, ich bin Álvaro Ortiz Troncoso
 
 **Wissenschaftlicher Softwareentwickler**
 
@@ -21,7 +21,7 @@ Angesprochen bin ich ab Entgeltgruppe 13 (mindestens E 11) bzw. einer tariflich 
   <img src="https://img.shields.io/badge/ORCID-0000--0001--7620--1907-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID">
 </a>
 
-## 🔨 Projekte im Fokus
+## Projekte im Fokus
 
 | Projekt | Beschreibung |
 |---|---|
@@ -32,11 +32,11 @@ Angesprochen bin ich ab Entgeltgruppe 13 (mindestens E 11) bzw. einer tariflich 
 | [pottery_classifier](https://github.com/aot29/pottery_classifier) | Machine Learning zur Klassifizierung von 3D-Modellen archäologischer Keramik. Jupyter Notebooks, Python. |
 | [VEUNDMINT_TUB_Brueckenkurs](https://github.com/aot29/VEUNDMINT_TUB_Brueckenkurs) | Mathematik-Brückenkurs (KIT / TU Berlin): LaTeX zu interaktivem HTML via XSLT und Python. |
 
-## 🍴 Aktuell fork ich herum mit
+## Aktuell fork ich herum mit
 
 - [IKON-ontology](https://github.com/aot29/IKON-ontology) — Die IKON-Ontologie zur semantischen Annotation von Biodiversitätsdaten
 
-## 🛠️ Werkzeugkasten
+## Werkzeugkasten
 
 **Sprachen**
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
