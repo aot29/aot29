@@ -55,7 +55,6 @@ Angesprochen bin ich ab Entgeltgruppe 13 (mindestens E 11) bzw. einer tariflich 
 ![XSLT](https://img.shields.io/badge/-XSLT-0175BC?style=flat-square&logo=xml&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Moodle](https://img.shields.io/badge/-Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)
 
 **Fachgebiete**
 ![Bioakustik](https://img.shields.io/badge/-Bioakustik-2EA44F?style=flat-square&logo=audacity&logoColor=white)
