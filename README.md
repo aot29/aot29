@@ -1,6 +1,6 @@
 # Hej, ich bin Álvaro Ortiz Troncoso 👋
 
-**Wissenschaftlicher Softwareentwickler**. 
+**Wissenschaftlicher Softwareentwickler**
 
 Ich suche eine Stelle als Wissenschaftlicher Mitarbeiter, Informatiker, Data Scientist oder Software Engineer auf Mittel- bis Senior-Level im Bereich Bildung, Wissenschaft und Verlagswesen, angesiedelt in Berlin, Potsdam oder Leipzig (auch Dresden und Chemnitz), mit anteiliger Arbeit von zu Hause. Ich habe einen Master in Informatik und bringe Kenntnisse in Datenmanagement, Machine Learning, Research Software Engineering, ETL sowie Python- und R-Programmierung mit. Auch Rollen bei Verlagen, Verlagsgruppen und digitalen Verlagseinheiten spreche ich an, wenn sie Softwareentwicklung, Daten oder digitale Produkte betreffen.
 Besonders interessant finde ich Positionen, die einen dieser Schwerpunkte haben:
@@ -27,10 +27,10 @@ Angesprochen bin ich ab Entgeltgruppe 13 (mindestens E 11) bzw. einer tariflich 
 |---|---|
 | [tsa-django-frontend](https://github.com/aot29/tsa-django-frontend) | Animal Sound Archive: Django-Suchfrontend und REST-API |
 | [birdsong-annotator](https://github.com/aot29/birdsong-annotator) | Django-App zur Verwaltung bioakustischer Aufnahmen: Wellenformen, Spektrogramme, ID3- und Darwin-Core-Metadaten, LLM-gestütztes Bearbeiten |
-| [AnimalAudiogramDatabase](https://github.com/aot29/AnimalAudiogramDatabase) | Community-basierte Weiterentwicklung der Animal Audiogram Database |
-| [biosoundslab](https://github.com/aot29/biosoundslab) | Plattform zur Verarbeitung und Analyse akustischer Monitoring-Daten aus Umwelt- und Tieraufnahmen |
-| [pottery_classifier](https://github.com/aot29/pottery_classifier) | Machine Learning zur Klassifizierung von 3D-Modellen archäologischer Keramik |
-| [VEUNDMINT_TUB_Brueckenkurs](https://github.com/aot29/VEUNDMINT_TUB_Brueckenkurs) | Mathematik-Brückenkurs (KIT / TU Berlin): LaTeX zu interaktivem HTML via XSLT |
+| [AnimalAudiogramDatabase](https://github.com/aot29/AnimalAudiogramDatabase) | Community-basierte Weiterentwicklung der Animal Audiogram Database. Django Frontend, REST Backend. |
+| [biosoundslab](https://github.com/aot29/biosoundslab) | Plattform zur Verarbeitung und Analyse akustischer Monitoring-Daten aus Umwelt- und Tieraufnahmen. Python und R. |
+| [pottery_classifier](https://github.com/aot29/pottery_classifier) | Machine Learning zur Klassifizierung von 3D-Modellen archäologischer Keramik. Jupyter Notebooks, Python. |
+| [VEUNDMINT_TUB_Brueckenkurs](https://github.com/aot29/VEUNDMINT_TUB_Brueckenkurs) | Mathematik-Brückenkurs (KIT / TU Berlin): LaTeX zu interaktivem HTML via XSLT und Python. |
 
 ## 🍴 Aktuell fork ich herum mit
 
